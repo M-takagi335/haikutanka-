@@ -1,0 +1,26 @@
+{
+  "name": "wakamekuri",
+  "version": "1.0.0",
+  "description": "俳句や短歌をランダムに表示する",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "data:import": "node scripts/import-poems.mjs",
+    "test": "node --test tests/reader.test.mjs",
+    "test:browser": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/M-takagi335/haikutanka-.git"
+  },
+  "bugs": {
+    "url": "https://github.com/M-takagi335/haikutanka-/issues"
+  },
+  "homepage": "https://github.com/M-takagi335/haikutanka-#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "cheerio": "^1.2.0"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+.wiki-cache/
+.vercel/
+playwright-report/
+test-results/

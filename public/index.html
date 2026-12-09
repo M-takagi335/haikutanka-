@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ee">
+  <meta name="description" content="日本の和歌・短歌・俳句を、ランダムに一作品ずつ鑑賞できます。">
+  <title>わかめくり</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#home" class="brand"><span class="seal" aria-hidden="true">歌</span>わかめくり</a>
+  </header>
+  <main id="app" aria-busy="true"><p class="message" role="status">作品を読み込んでいます…</p></main>
+  <nav id="navigation" class="navigation" aria-label="メインナビゲーション">
+    <a href="#home" data-page="home"><span data-icon="home"></span>ホーム</a>
+    <a href="#favorites" data-page="favorites"><span data-icon="bookmark"></span>お気に入り</a>
+    <a href="#settings" data-page="settings"><span data-icon="settings"></span>設定</a>
+  </nav>
+</body>
+</html>
